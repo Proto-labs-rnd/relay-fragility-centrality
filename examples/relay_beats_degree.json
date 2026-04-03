@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"name": "a", "quality": 0.83},
+    {"name": "b", "quality": 0.82},
+    {"name": "c", "quality": 0.76},
+    {"name": "d", "quality": 0.73},
+    {"name": "e", "quality": 0.77},
+    {"name": "f", "quality": 0.75}
+  ],
+  "edges": [
+    {"src": "a", "dst": "c", "weight": 0.34},
+    {"src": "a", "dst": "d", "weight": 0.44},
+    {"src": "b", "dst": "d", "weight": 0.29},
+    {"src": "b", "dst": "e", "weight": 0.66},
+    {"src": "b", "dst": "f", "weight": 0.24},
+    {"src": "d", "dst": "e", "weight": 0.38},
+    {"src": "e", "dst": "f", "weight": 0.31}
+  ]
+}

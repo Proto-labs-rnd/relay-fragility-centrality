@@ -1,0 +1,5 @@
+[analysis]
+threshold = 0.62
+decay_hit = 0.28
+critical_penalty = 0.25
+budget = 2

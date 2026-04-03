@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {"name": "file_read", "quality": 0.78},
+    {"name": "tool_search", "quality": 0.74},
+    {"name": "memory_lookup", "quality": 0.71},
+    {"name": "query_router", "quality": 0.76},
+    {"name": "benchmark_runner", "quality": 0.82},
+    {"name": "description_tuning", "quality": 0.8},
+    {"name": "cron_hygiene", "quality": 0.77},
+    {"name": "promotion_gate", "quality": 0.79}
+  ],
+  "edges": [
+    {"src": "file_read", "dst": "tool_search", "weight": 0.45},
+    {"src": "file_read", "dst": "memory_lookup", "weight": 0.3},
+    {"src": "tool_search", "dst": "query_router", "weight": 0.4},
+    {"src": "tool_search", "dst": "benchmark_runner", "weight": 0.35},
+    {"src": "memory_lookup", "dst": "query_router", "weight": 0.25},
+    {"src": "memory_lookup", "dst": "promotion_gate", "weight": 0.3},
+    {"src": "query_router", "dst": "description_tuning", "weight": 0.45},
+    {"src": "query_router", "dst": "cron_hygiene", "weight": 0.2},
+    {"src": "benchmark_runner", "dst": "description_tuning", "weight": 0.2},
+    {"src": "description_tuning", "dst": "promotion_gate", "weight": 0.4},
+    {"src": "cron_hygiene", "dst": "promotion_gate", "weight": 0.15}
+  ]
+}
